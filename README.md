@@ -1,5 +1,8 @@
 # Smooth UI Toolkit
 
+> [!NOTE]
+> 本项目已逐步停止功能更新，新项目欢迎转向 [**MooncakeUI**](https://github.com/Forairaaaaa/mooncake-ui)（面向嵌入式设备的 Agent-native C++20 图形引擎与 UI 工具集）。
+
 - Spring、Easing 动画插值，RGB 颜色过渡插值
 - Lvgl C++ 封装，NumberFlow 风格控件
 - 动画菜单抽象
